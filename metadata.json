@@ -1,0 +1,6 @@
+{
+  "name": "حارس الشبكة",
+  "description": "تطبيق إدارة شبكة الوايفاي والأجهزة المتصلة مع جدار ناري، تقارير المواقع الأكثر زيارة، ورادار قياس المسافة من المودم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
